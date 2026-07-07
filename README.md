@@ -1,0 +1,2 @@
+# HAL
+MiniGPT local model
